@@ -15,3 +15,4 @@ The program displays a menu of alternatives to:
 
 If the rooms in a particular category are full, your program asks the person if it is acceptable to be placed in the 
 other category. If yes, appropriate room is assigned.
+Change made by master branch
